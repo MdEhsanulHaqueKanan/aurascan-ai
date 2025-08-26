@@ -1,0 +1,14 @@
+# Ignore the large raw and processed data folders
+data/raw/
+data/processed/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore environment files
+.env
+.venv
+
+# Ignore large model files
+models/best_model.pth
